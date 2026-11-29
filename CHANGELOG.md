@@ -1,3 +1,7 @@
+## v1.48.0 - 2026-11-29
+### Features
+- 43cc89b feat: create multiple security groups in one module call ([#106](https://github.com/terraform-yacloud-modules/terraform-yandex-security-group/pull/106))
+
 ## v1.47.0 - 2026-11-18
 ### Miscellaneous
 - 262a44b ci: run semver job only on push to main ([#105](https://github.com/terraform-yacloud-modules/terraform-yandex-security-group/pull/105))
